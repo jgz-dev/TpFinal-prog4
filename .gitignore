@@ -1,0 +1,32 @@
+# --- Root ignores (monorepo) ---
+# Env files
+.env
+**/.env
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python caches
+**/__pycache__/
+**/*.py[cod]
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Logs
+**/*.log
+
+# VS Code local history
+.history/
+
+# IDE
+**/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
